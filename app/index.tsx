@@ -97,10 +97,10 @@ const styles = StyleSheet.create({
   header: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16 },
   title: { fontSize: 28, fontWeight: 'bold' },
 addButton: {
-  backgroundColor: '#4CAF50',
-  width: 48,      // make width = height
+  backgroundColor: '#de8846',
+  width: 48,    
   height: 48,
-  borderRadius: 24, // half of width/height for perfect circle
+  borderRadius: 24,
   justifyContent: 'center',
   alignItems: 'center',
   shadowColor: '#000',
@@ -121,7 +121,7 @@ addButton: {
 
   filterContainer: { flexDirection: 'row', justifyContent: 'center', marginBottom: 16 },
   filterButton: { paddingVertical: 6, paddingHorizontal: 16, borderRadius: 20, backgroundColor: '#e0e0e0', marginHorizontal: 4 },
-  filterButtonActive: { backgroundColor: '#4CAF50' },
+  filterButtonActive: { backgroundColor: '#de8846' },
   filterText: { fontSize: 14, color: '#555' },
   filterTextActive: { color: '#fff', fontWeight: 'bold' },
 

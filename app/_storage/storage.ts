@@ -18,7 +18,7 @@ export const loadTransactions = async (): Promise<Transaction[]> => {
   }
 };
 
-// Save a new transaction
+//this is for saving a transaction
 export const saveTransaction = async (transaction: Transaction) => {
   try {
     const existing = await loadTransactions();

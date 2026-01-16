@@ -4,5 +4,5 @@ export type Transaction = {
   type: 'income' | 'expense';
   amount: number;
   description: string;
-  date: string; // ISO string
+  date: string; // ISO date string
 };
