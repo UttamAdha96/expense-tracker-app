@@ -1,50 +1,63 @@
-# Welcome to your Expo app 👋
+# Expense Tracker App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple and clean **React Native expense tracker** built with **Expo**.  
+Track your income and expenses, filter by day/month/year, and manage transactions easily.
 
-## Get started
+---
 
-1. Install dependencies
+## 🖥️ Features
 
-   ```bash
-   npm install
-   ```
+- Add income and expense transactions.
+- Filter transactions by **day**, **month**, or **year**.
+- View **total income, total expense, and balance**.
+- Persistent storage using **AsyncStorage**.
+- Modern UI with **SafeAreaView**, card-style layout, and circular buttons.
+- Back button support and smooth navigation between screens.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 📱 Screens
 
-In the output, you'll find options to open the app in a
+1. **Home Screen**
+   - Shows total balance, income, and expense.
+   - List of filtered transactions.
+   - Filter buttons (day/month/year).
+   - Add button to navigate to Add Transaction screen.
+![Screenshot_2026-01-16-10-45-11-84_f73b71075b1de7323614b647fe394240](https://github.com/user-attachments/assets/24afffe6-8a26-4486-a171-a833df5c66db)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+2. **Add Transaction Screen**
+   - Form to add a new transaction: title, amount, type (income/expense).
+   - Modern card-style UI with rounded inputs.
+   - Back button to return to Home screen.
+   - Save button to persist transaction using AsyncStorage.
+![Screenshot_2026-01-16-10-44-02-14_f73b71075b1de7323614b647fe394240](https://github.com/user-attachments/assets/9e497433-9b2b-44ea-a120-cf5638b30d2b)
 
-## Get a fresh project
 
-When you're ready, run:
+---
+
+## 🛠️ Tech Stack
+
+- **React Native** (with Expo)
+- **TypeScript**
+- **React Navigation / Expo Router**
+- **@react-native-async-storage/async-storage**
+- **@react-native-picker/picker** for selecting transaction type
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js >= 16
+- npm or yarn
+- Expo CLI installed (local CLI recommended)
+
+### Installation
+
+1. Clone the repo:
 
 ```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+git clone https://github.com/<your-username>/expense-tracker-app.git
+cd expense-tracker-app
